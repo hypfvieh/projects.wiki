@@ -7,5 +7,5 @@
 * [Perl](perl)
  * [mysql/mysqltool.pl](mysql-mysqltool.pl)
 * [Pascal](pascal)
- * [WinKeyToogle](pascal-winkeytoggle)
+ * [WinKeyToggle](pascal-winkeytoggle)
 * [Legacy](legacy-code)
